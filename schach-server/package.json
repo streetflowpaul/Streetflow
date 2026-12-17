@@ -1,0 +1,10 @@
+{
+  "name": "schach-zu-zweit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sync-Server und Bestenliste für die Schachseite auf streetflow.tech/schach",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
